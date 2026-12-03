@@ -1,6 +1,5 @@
 package io.rabobank.ret.plugins
 
-import com.fasterxml.jackson.databind.ObjectMapper
 import io.rabobank.ret.RetContext
 import io.rabobank.ret.config.Environment
 import io.rabobank.ret.context.ExecutionContext
@@ -12,6 +11,7 @@ import picocli.CommandLine.Model.CommandSpec
 import picocli.CommandLine.Model.OptionSpec
 import picocli.CommandLine.Model.PositionalParamSpec
 import picocli.CommandLine.ParseResult
+import tools.jackson.databind.ObjectMapper
 import kotlin.io.path.pathString
 
 @ApplicationScoped

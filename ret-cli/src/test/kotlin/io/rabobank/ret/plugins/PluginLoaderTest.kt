@@ -1,6 +1,5 @@
 package io.rabobank.ret.plugins
 
-import com.fasterxml.jackson.module.kotlin.jacksonObjectMapper
 import io.rabobank.ret.config.Environment
 import io.rabobank.ret.context.ExecutionContext
 import io.rabobank.ret.plugin.Plugin
@@ -11,6 +10,7 @@ import org.junit.jupiter.params.ParameterizedTest
 import org.junit.jupiter.params.provider.ValueSource
 import picocli.CommandLine
 import picocli.CommandLine.Command
+import tools.jackson.module.kotlin.jacksonObjectMapper
 import java.nio.file.Path
 
 class PluginLoaderTest {
