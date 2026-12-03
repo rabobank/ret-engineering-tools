@@ -1,12 +1,12 @@
 package io.rabobank.ret.plugins
 
-import com.fasterxml.jackson.databind.ObjectMapper
-import com.fasterxml.jackson.module.kotlin.readValue
 import io.rabobank.ret.plugin.Plugin
 import io.rabobank.ret.plugin.PluginDefinition
 import io.rabobank.ret.util.OsUtils
 import jakarta.enterprise.context.ApplicationScoped
 import jakarta.enterprise.inject.Produces
+import tools.jackson.databind.ObjectMapper
+import tools.jackson.module.kotlin.readValue
 import java.nio.file.Path
 import kotlin.io.path.ExperimentalPathApi
 import kotlin.io.path.walk
