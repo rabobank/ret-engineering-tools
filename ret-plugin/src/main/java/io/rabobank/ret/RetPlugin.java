@@ -1,7 +1,7 @@
 package io.rabobank.ret;
 
-import com.fasterxml.jackson.core.JsonProcessingException;
-import com.fasterxml.jackson.databind.ObjectMapper;
+import tools.jackson.core.JacksonException;
+import tools.jackson.databind.json.JsonMapper;
 import io.quarkus.logging.Log;
 import io.quarkus.picocli.runtime.PicocliRunner;
 import io.quarkus.runtime.Quarkus;
@@ -14,7 +14,7 @@ import org.graalvm.nativeimage.c.type.CTypeConversion;
 
 @SuppressWarnings("unused")
 public final class RetPlugin {
-    private static final ObjectMapper OBJECT_MAPPER = new ObjectMapper();
+    private static final JsonMapper OBJECT_MAPPER = JsonMapper.builder().build();
 
     private RetPlugin() {
 
@@ -33,7 +33,7 @@ public final class RetPlugin {
             var retContext = OBJECT_MAPPER.readValue(resultString, RetContext.class);
             RetContextConfiguration.RET_CONTEXT_INSTANCE = retContext;
             Quarkus.run(PicocliRunner.class, retContext.getCommand().toArray(new String[0]));
-        } catch (JsonProcessingException e) {
+        } catch (JacksonException e) {
             Log.error(e.getMessage(), e);
         }
     }
