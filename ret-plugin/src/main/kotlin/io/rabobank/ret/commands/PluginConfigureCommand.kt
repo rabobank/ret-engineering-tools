@@ -1,5 +1,6 @@
 package io.rabobank.ret.commands
 
+import com.fasterxml.jackson.databind.ObjectMapper
 import io.quarkus.logging.Log
 import io.rabobank.ret.RetConsole
 import io.rabobank.ret.configuration.Config
@@ -9,7 +10,6 @@ import io.rabobank.ret.util.Logged
 import picocli.CommandLine.Command
 import picocli.CommandLine.Model.CommandSpec
 import picocli.CommandLine.Spec
-import tools.jackson.databind.ObjectMapper
 
 /**
  * Plugin Configure Command

@@ -1,5 +1,6 @@
 package io.rabobank.ret.commands
 
+import com.fasterxml.jackson.databind.ObjectMapper
 import io.quarkus.logging.Log
 import io.rabobank.ret.RetConsole
 import io.rabobank.ret.util.IntrospectionUtil
@@ -9,7 +10,6 @@ import picocli.CommandLine.Command
 import picocli.CommandLine.Model.CommandSpec
 import picocli.CommandLine.Parameters
 import picocli.CommandLine.Spec
-import tools.jackson.databind.ObjectMapper
 import java.io.File
 import java.io.FileNotFoundException
 import kotlin.io.path.createDirectories

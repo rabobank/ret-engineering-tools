@@ -1,5 +1,6 @@
 package io.rabobank.ret.commands
 
+import com.fasterxml.jackson.module.kotlin.jacksonObjectMapper
 import io.mockk.every
 import io.mockk.mockk
 import io.mockk.spyk
@@ -14,7 +15,6 @@ import org.junit.jupiter.api.fail
 import org.junit.jupiter.api.io.TempDir
 import picocli.CommandLine
 import picocli.CommandLine.Model.CommandSpec
-import tools.jackson.module.kotlin.jacksonObjectMapper
 import java.nio.file.Files
 import java.nio.file.Path
 import kotlin.io.path.createDirectories

@@ -1,13 +1,13 @@
 package io.rabobank.ret.configuration
 
+import com.fasterxml.jackson.databind.ObjectMapper
+import com.fasterxml.jackson.module.kotlin.convertValue
+import com.fasterxml.jackson.module.kotlin.readValue
 import io.quarkus.logging.Log
 import io.rabobank.ret.RetConsole
 import io.rabobank.ret.util.OsUtils
 import jakarta.inject.Inject
 import org.eclipse.microprofile.config.inject.ConfigProperty
-import tools.jackson.databind.ObjectMapper
-import tools.jackson.module.kotlin.convertValue
-import tools.jackson.module.kotlin.readValue
 
 /**
  * Implement this class in an ApplicationScoped class if you need custom configurations in your plugin.
