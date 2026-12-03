@@ -57,9 +57,9 @@
         <maven-resources-plugin.version>3.5.0</maven-resources-plugin.version>
         <maven-source-plugin.version>3.4.0</maven-source-plugin.version>
         <os-maven-plugin.version>1.7.1</os-maven-plugin.version>
-        <quarkus.platform.version>3.40.1.2</quarkus.platform.version>
+        <quarkus.platform.version>4.0.1</quarkus.platform.version>
         <surefire-plugin.version>3.6.1</surefire-plugin.version>
-        <versions-maven-plugin.version>2.25.2</versions-maven-plugin.version>
+        <versions-maven-plugin.version>2.25.3</versions-maven-plugin.version>
 
         <assertj-core.version>3.27.7</assertj-core.version>
         <commons-lang3.version>3.22.0</commons-lang3.version>
