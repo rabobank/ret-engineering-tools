@@ -16,7 +16,7 @@ private const val RET_VERSION = "ret_config_version"
 /**
  * Access the RET Configurations
  *
- * This class gives to access configurations set by the user.
+ * This class gives access to configurations set by the user.
  */
 @ApplicationScoped
 class RetConfig(

@@ -90,7 +90,7 @@ open class Configurable {
     open fun keysToMigrate() = emptyList<Pair<String, String>>()
 
     /**
-     * Helper method to convert a simple Map to type-safe plugin specifc configuration.
+     * Helper method to convert a simple Map to type-safe plugin specific configuration.
      */
     inline fun <reified T> convertTo() = objectMapper.convertValue<T>(pluginConfig.config)
 }
